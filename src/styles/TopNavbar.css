@@ -1,0 +1,148 @@
+.custom-navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 65px;
+  padding: 0 5px;
+  box-shadow: 0 4px 4px rgba(45,51,58,0.5);
+  background-color: white !important;
+  z-index: 1050;
+}
+/* Center group for nav, search, and profile */
+.navbar-center-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  background-color: #fff;
+}
+/* Nav links */
+.custom-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+.custom-tap {
+  width: 100px;
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  text-decoration: none;
+  color: #2d333a;
+}
+.custom-tap:hover {
+  opacity: 0.5;
+  background-color: #f7b801;
+  color: #fff !important;
+}
+.custom-tap.active {
+  background-color: #f7b801 !important;
+  color: #fff !important;
+}
+/* Search form */
+.custom-form-nav {
+  border-radius: 8px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+}
+
+/* Search button */
+.custom-Btn {
+  background-color: white !important;
+  color: #2d333a !important;
+  border: 1px solid #f7b801 !important;
+  transition: all 0.3s ease;
+}
+
+.custom-Btn:hover {
+  opacity: 0.5;
+  background-color: #f7b801 !important;
+  color: #fff !important;
+}
+/* Profile section */
+.profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  margin: 5px;
+  background: #fff;
+  border-radius: 50px;
+  padding: 4px 12px;
+}
+/* Dropdown arrow */
+.dropdown-arrow {
+  width: 53px;
+  height: 53px;
+  transition: transform 0.3s ease-in-out;
+}
+.dropdown-arrow.rotate {
+  transform: rotate(180deg);
+}
+/* Dropdown menu */
+.dropdown-menu-custom {  
+  position: relative;
+  top: 68px;
+  right: 0;
+  left: auto;
+  background-color: #fff;
+  border-radius: 10px;  
+  padding: 10px;
+  z-index: 10;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* Logout button */
+.logout-btn {
+  border: none;
+  background-color: transparent;
+  justify-content: center;
+  text-decoration: none;
+  color: #2d333a;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+.logout-btn:hover {
+  background-color: #f7b801;
+  color: #fff;
+}
+/* Responsive styles */
+@media (max-width: 991.98px) {
+  .navbar-center-group {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .custom-nav {
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100%;
+  }
+  .custom-form-nav {
+    justify-content: center !important;
+    margin: 1rem 0;
+    width: 100%;
+  }
+  .profile-wrapper {
+    justify-content: center !important;
+    margin: 1rem 0;
+    width: 100%;
+  }
+  .dropdown-menu-custom {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    justify-content: center !important;
+  }
+}

@@ -1,0 +1,143 @@
+.custom-navbar{
+  position: fixed;
+  top: 0;
+  height: 65px;
+  gap: 25px;
+  padding: 0 5px;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(45, 51, 58, 0.5);
+  background-color: white !important;
+}
+.custom-nav{
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+.custom-tap{
+  width: 100px;  
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+}
+.custom-tap:hover{
+  opacity: 0.5;
+  background-color: #f7b801;
+  border-radius: 10px;
+  color: white !important;
+  transition: all 0.3s ease-in-out;
+}
+.custom-tap.active{
+ background-color: #f7b801 !important;
+  border-radius: 10px;
+  color: white !important;
+}
+.custom-Btn{
+  background-color: white;
+  color: #2d333a;
+  border: 1px solid #f7b801;
+  transition: all 0.3s ease;
+}
+.custom-Btn:hover{
+  opacity: 0.5;
+  background-color: #f7b801;
+  border-radius: 10px;
+  color: white !important;
+  transition: all 0.3s ease-in-out;
+}
+.profile-wrapper{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  margin: 5px;
+}
+.dropdown-arrow{
+  width: 53px;
+  height: 53px;
+  transition: transform 0.3s ease-in-out;
+}
+.dropdown-arrow.rotate{
+  transform: rotate(180deg);
+}
+.dropdown-menu-custom{
+  position: absolute;
+  top: 60px;
+  right: 220px;
+  left: auto;
+  transform: none;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(45, 51, 58, 0.5);
+  padding: 10px;
+  z-index: 10;
+  min-width: 150px;
+}
+/* Remove left/transform for mobile */
+@media (max-width: 991.98px) {
+  .dropdown-menu-custom {
+    left: auto;
+    right: 0;
+    transform: none;
+    text-align: center;
+  }
+}
+/* For mobile, keep it centered under the profile icon */
+@media (max-width: 991.98px) {
+  .dropdown-menu-custom {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+}
+
+.logout-btn{  
+  border: none;
+  background-color: transparent;
+  text-decoration: none;
+  color: #2d333a;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px;
+}
+.logout-btn:hover{
+  background-color: #f7b801;
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Make the collapsed menu background white */
+.navbar-collapse {
+  background: #fff !important;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Center nav links and form in collapsed state */
+@media (max-width: 991.98px) {
+  .custom-nav {
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100%;
+  }
+  .custom-form-nav {
+    justify-content: center !important;
+    margin: 1rem 0;
+    width: 100%;
+  }
+  .profile-wrapper {
+    justify-content: center;
+    display: flex;
+    margin: 1rem 0;
+    width: 100%;
+  }
+  .dropdown-menu-custom {
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+}

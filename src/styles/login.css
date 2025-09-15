@@ -1,0 +1,27 @@
+.login-page {
+  background: linear-gradient(to bottom right, #42c2f5, #9be0f5);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.crest {
+  width: 70px;
+}
+
+.globe-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+.globe-side img {
+  max-width: 90%;
+  height: auto;
+}

@@ -1,0 +1,9 @@
+.file-actions {
+  display: none;
+  gap: 0.5rem;
+}
+
+.file-item:hover .file-actions {
+  display: flex;
+}
+

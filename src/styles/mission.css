@@ -1,0 +1,23 @@
+.custom-tabs .nav-link{
+color: #2d333a !important;
+}
+.custom-tabs .nav-link.active{
+  color: #2d333a !important;
+  font-weight: bold;
+}
+.custom-Btn-danger{
+  background-color: white !important;
+  color: #2d333a !important;
+  border: 1px solid #DC3545 !important;
+  transition: all 0.3s ease;
+}
+.custom-Btn-danger:hover{
+  opacity: 0.5;
+  background-color: #DC3545 !important;
+  color: #fff !important;
+}
+.custom-BTn-card{
+  padding-top: 10px;
+  height: 40px;
+  margin: 5px;
+}
